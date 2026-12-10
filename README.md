@@ -1,4 +1,4 @@
-# ms_identity_oauth_permissions_audit
+# OAuth Permissions Audit
 
 PowerShell scripts to audit two of the most abused attack surfaces in Microsoft Entra ID:
 
